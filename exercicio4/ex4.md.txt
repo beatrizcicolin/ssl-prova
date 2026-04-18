@@ -1,0 +1,3 @@
+O CSR (Certificate Signing Request) é uma solicitação de certificado digital que contém informações sobre a entidade solicitante, como nome, organização e localização, além da chave pública associada.
+
+Neste exercício, o CSR foi gerado a partir da chave privada criada anteriormente. Esse arquivo é normalmente enviado para uma Autoridade Certificadora (CA), que valida as informações e emite um certificado digital confiável. Mesmo em ambientes de teste, como neste caso, o CSR é uma etapa essencial no processo de criação de certificados.

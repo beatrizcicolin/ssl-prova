@@ -1,0 +1,3 @@
+Neste exercício, foi criado um diretório específico para armazenar certificados digitais. A organização em diretórios é uma prática importante em sistemas computacionais, pois facilita o gerenciamento e a segurança dos arquivos.
+
+O diretório /etc/ssl/certificates foi escolhido por ser um local padrão utilizado em sistemas Linux para armazenar certificados SSL. Essa estrutura permite manter os arquivos organizados e acessíveis para aplicações que necessitam de comunicação segura.

@@ -1,0 +1,3 @@
+Neste exercício, foi iniciado um servidor web simples utilizando Python, configurado para escutar na porta 8443. A intenção é simular um ambiente HTTPS, onde a comunicação deveria ser segura.
+
+Ao acessar o servidor pelo navegador utilizando HTTPS, é exibido um aviso de segurança. Isso ocorre porque o certificado utilizado não é confiável (autoassinado) e não foi validado por uma autoridade certificadora. Esse comportamento é esperado e demonstra como os navegadores protegem os usuários contra possíveis riscos de segurança.

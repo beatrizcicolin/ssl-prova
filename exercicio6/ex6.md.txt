@@ -1,0 +1,3 @@
+O SCP (Secure Copy Protocol) é um protocolo utilizado para transferir arquivos de forma segura entre máquinas em uma rede, utilizando criptografia baseada em SSH.
+
+Neste exercício, foi realizada (ou tentada) a transferência do certificado digital para outro sistema. Esse processo demonstra como arquivos sensíveis podem ser enviados com segurança. Caso tenha ocorrido erro, isso pode estar relacionado a configurações de rede ou autenticação, o que também faz parte do aprendizado prático sobre ambientes reais.

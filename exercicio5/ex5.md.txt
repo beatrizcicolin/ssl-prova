@@ -1,0 +1,3 @@
+Neste exercício, foi gerado um certificado digital autoassinado com validade de 365 dias. Um certificado digital serve para identificar uma entidade e permitir a comunicação segura por meio de criptografia.
+
+Como o certificado foi assinado pela própria chave privada (autoassinado), ele não é reconhecido como confiável por navegadores e sistemas, pois não foi validado por uma Autoridade Certificadora oficial. Ainda assim, esse tipo de certificado é amplamente utilizado em ambientes de teste e desenvolvimento.

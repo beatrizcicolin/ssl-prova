@@ -1,0 +1,3 @@
+A chave privada é um dos componentes fundamentais da criptografia assimétrica. Ela é utilizada para descriptografar informações e também para assinar digitalmente dados, garantindo autenticidade e integridade.
+
+Neste exercício, foi gerada uma chave privada utilizando o algoritmo RSA com tamanho de 2048 bits, considerado seguro para a maioria das aplicações atuais. É importante destacar que a chave privada deve ser mantida em sigilo absoluto, pois qualquer pessoa que tenha acesso a ela pode comprometer a segurança do sistema.

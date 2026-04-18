@@ -1,0 +1,3 @@
+O OpenSSL é uma ferramenta essencial na área de segurança da informação, utilizada para implementar criptografia e gerenciar certificados digitais. Ele permite a criação de chaves criptográficas, geração de certificados e estabelecimento de conexões seguras utilizando protocolos como SSL/TLS.
+
+Neste exercício, foi realizada a instalação do OpenSSL no sistema operacional, além da verificação da sua versão. Esse processo garante que o ambiente esteja preparado para executar operações criptográficas necessárias nos próximos exercícios.

@@ -1,0 +1,3 @@
+Neste exercício, foi realizada a verificação do certificado digital diretamente no navegador. Essa etapa permite visualizar informações como emissor, validade e nível de confiança do certificado.
+
+O navegador indica que o certificado não é confiável, justamente por ser autoassinado. Essa validação é importante para entender como os sistemas avaliam a autenticidade de certificados e garantem a segurança das conexões HTTPS.
